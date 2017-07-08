@@ -1,8 +1,8 @@
 ## Interface
 ### Factory(Creator)
-create(...) : Product 생성을 위한 Method Template 정의
+create(...) : Product 생성을 위한 Method Template 정의(Abstract로 선언된 Method를 사용)
 
-Etc Abstract Methods...
+Etc Abstract Methods... : create method에서 사용될 메소드들을 선언(Abstract, Default method 선언(단 호출 시, Exception 발생하도록 구현))
 
 ### Device(Product)
 
