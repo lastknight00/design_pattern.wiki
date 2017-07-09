@@ -4,6 +4,8 @@
 
 [Composite](https://github.com/lastknight00/design_pattern/wiki/Composite)
 
+[Decorator](https://github.com/lastknight00/design_pattern/wiki/Decorator)
+
 [Iterator](https://github.com/lastknight00/design_pattern/wiki/Iterator)
 
 [Factory Method](https://github.com/lastknight00/design_pattern/wiki/Factory-Method)
