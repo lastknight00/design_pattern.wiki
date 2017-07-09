@@ -1,3 +1,5 @@
+[Adapter](https://github.com/lastknight00/design_pattern/wiki/Adapter)
+
 [Composite](https://github.com/lastknight00/design_pattern/wiki/Composite)
 
 [Iterator](https://github.com/lastknight00/design_pattern/wiki/Iterator)
