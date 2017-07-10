@@ -1,5 +1,9 @@
 [Adapter](https://github.com/lastknight00/design_pattern/wiki/Adapter)
 
+[Builder(1)](https://github.com/lastknight00/design_pattern/wiki/Builder(1))
+
+[Builder(2)](https://github.com/lastknight00/design_pattern/wiki/Builder(2))
+
 [Command](https://github.com/lastknight00/design_pattern/wiki/Command)
 
 [Composite](https://github.com/lastknight00/design_pattern/wiki/Composite)
